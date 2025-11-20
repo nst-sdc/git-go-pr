@@ -1,38 +1,63 @@
 ---
 ---
 
-<footer class="bg-gray-900 text-white border-t border-gray-800">
-  <div class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-      <div>
-        <h3 class="text-lg font-semibold mb-4 text-white">Hacktoberfest 2025</h3>
-        <p class="text-gray-300 text-sm">
+<footer class="relative bg-gradient-to-b from-gray-900 via-black to-gray-950 text-white border-t border-green-500/20 overflow-hidden">
+  <!-- Animated background elements -->
+  <div class="absolute inset-0 opacity-10">
+    <div class="absolute top-0 left-0 w-full h-full bg-[url('data:image/svg+xml,%3Csvg%20width%3D%2260%22%20height%3D%2260%22%20viewBox%3D%220%200%2060%2060%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cg%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%3Cg%20fill%3D%22%2310b981%22%20fill-opacity%3D%220.4%22%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%2230%22%20r%3D%222%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')]"></div>
+  </div>
+  
+  <!-- Gradient overlay -->
+  <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+  
+  <div class="relative z-10 max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
+    <div class="text-center space-y-3">
+      <!-- Main content -->
+      <div class="max-w-2xl mx-auto">
+        <h3 class="text-xl md:text-2xl font-black mb-2 bg-gradient-to-r from-green-400 via-lime-400 to-green-300 bg-clip-text text-transparent">
+          NST-SDC
+        </h3>
+        <p class="text-gray-300 text-sm md:text-base leading-relaxed">
           Supporting open source and celebrating the amazing contributions from developers worldwide.
         </p>
       </div>
       
-      <div>
-        <h3 class="text-lg font-semibold mb-4 text-white">Quick Links</h3>
-        <ul class="space-y-2 text-sm">
-          <li><a href="/" class="text-gray-300 hover:text-white transition-colors">Dashboard</a></li>
-          <li><a href="/leaderboard" class="text-gray-300 hover:text-white transition-colors">Leaderboard</a></li>
-        </ul>
+      <!-- Decorative divider -->
+      <div class="flex items-center justify-center py-3">
+        <div class="h-px w-24 bg-gradient-to-r from-transparent via-green-500/50 to-transparent"></div>
+        <div class="mx-4 w-2 h-2 rounded-full bg-green-400 animate-pulse"></div>
+        <div class="h-px w-24 bg-gradient-to-r from-transparent via-green-500/50 to-transparent"></div>
       </div>
       
-      <div>
-        <h3 class="text-lg font-semibold mb-4 text-white">Resources</h3>
-        <ul class="space-y-2 text-sm">
-          <li><a href="https://hacktoberfest.com" target="_blank" class="text-gray-300 hover:text-white transition-colors">Official Hacktoberfest</a></li>
-          <li><a href="https://github.com" target="_blank" class="text-gray-300 hover:text-white transition-colors">GitHub</a></li>
-          <li><a href="/leaderboard" class="text-gray-300 hover:text-white transition-colors">Leaderboard</a></li>
-        </ul>
+      <!-- Copyright -->
+      <div class="pt-2">
+        <p class="text-gray-400 text-sm font-medium">
+          © 2025 NSTSDC open source community
+        </p>
+        <p class="text-green-400/70 text-xs mt-1 font-semibold tracking-wide">
+          Built with 💚 by NST-SDC Team
+        </p>
       </div>
     </div>
-    
-    <div class="mt-8 pt-8 border-t border-gray-700 text-center">
-      <p class="text-gray-400 text-sm">
-        © 2025 Hacktoberfest Tracker. NSTSDC open source community.
-      </p>
-    </div>
   </div>
+  
+  <!-- Bottom accent line -->
+  <div class="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-green-500 via-lime-400 to-green-500"></div>
 </footer>
+
+<style>
+  @keyframes pulse-glow {
+    0%, 100% {
+      opacity: 0.7;
+      box-shadow: 0 0 10px rgba(34, 197, 94, 0.5);
+    }
+    50% {
+      opacity: 1;
+      box-shadow: 0 0 20px rgba(34, 197, 94, 0.8);
+    }
+  }
+  
+  footer .animate-pulse {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+</style>

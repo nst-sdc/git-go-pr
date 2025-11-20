@@ -14,6 +14,6 @@ export default defineConfig({
       applyBaseStyles: true,
     }),
     react(),
-    vue({ devtools: true }),
+    vue(),
   ],
 })
